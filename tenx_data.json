@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 19:48 JST",
+  "updated_at": "2026-12-04 20:07 JST",
   "engine_version": "4.1-completed-session",
   "scoring": {
     "valuation": 20,
@@ -15,9 +15,9 @@
       "completed_session_only": true,
       "screen_target": 500,
       "screened": 500,
-      "history_ok": 485,
-      "liquidity_selected": 485,
-      "fundamental_analyzed": 485,
+      "history_ok": 484,
+      "liquidity_selected": 484,
+      "fundamental_analyzed": 484,
       "short_candidates": 105,
       "medium_candidates": 122,
       "long_candidates": 175
@@ -52,7 +52,7 @@
         "catalyst": 64.2,
         "trend_theme": "AI・データセンター",
         "trend_score": 78.2,
-        "market_heat": 88.7,
+        "market_heat": 88.8,
         "grades": {
           "valuation": "D",
           "quality": "D",
@@ -144,7 +144,7 @@
         "catalyst": 65.3,
         "trend_theme": "半導体",
         "trend_score": 88.0,
-        "market_heat": 76.0,
+        "market_heat": 76.1,
         "grades": {
           "valuation": "D",
           "quality": "D",
@@ -204,7 +204,7 @@
         "code": "4661",
         "price": 3775.0,
         "change_pct": -0.16,
-        "score": 64.7,
+        "score": 64.8,
         "signal": "注目",
         "valuation": 44.2,
         "quality": 56.7,
@@ -213,7 +213,7 @@
         "catalyst": 53.4,
         "trend_theme": "その他",
         "trend_score": 61.2,
-        "market_heat": 83.8,
+        "market_heat": 83.9,
         "grades": {
           "valuation": "D",
           "quality": "D",
@@ -250,7 +250,7 @@
         "code": "6965",
         "price": 2168.0,
         "change_pct": -2.54,
-        "score": 63.6,
+        "score": 63.7,
         "signal": "注目",
         "valuation": 58.9,
         "quality": 65.4,
@@ -259,7 +259,7 @@
         "catalyst": 77.4,
         "trend_theme": "半導体",
         "trend_score": 88.0,
-        "market_heat": 56.1,
+        "market_heat": 56.2,
         "grades": {
           "valuation": "D",
           "quality": "C",
@@ -365,7 +365,7 @@
         "code": "8001",
         "price": 2356.0,
         "change_pct": -0.19,
-        "score": 59.2,
+        "score": 59.1,
         "signal": "注目",
         "valuation": 60.1,
         "quality": 61.0,
@@ -374,7 +374,7 @@
         "catalyst": 67.0,
         "trend_theme": "商社",
         "trend_score": 38.5,
-        "market_heat": 72.9,
+        "market_heat": 72.8,
         "grades": {
           "valuation": "D",
           "quality": "D",
@@ -397,7 +397,7 @@
         "catalyst": 22.8,
         "trend_theme": "金融・証券",
         "trend_score": 31.5,
-        "market_heat": 90.0,
+        "market_heat": 90.1,
         "grades": {
           "valuation": "C",
           "quality": "D",
@@ -457,7 +457,7 @@
         "code": "6645",
         "price": 4831.0,
         "change_pct": -3.92,
-        "score": 52.5,
+        "score": 52.6,
         "signal": "注目",
         "valuation": 63.8,
         "quality": 51.7,
@@ -466,7 +466,7 @@
         "catalyst": 73.2,
         "trend_theme": "電線・電力インフラ",
         "trend_score": 65.9,
-        "market_heat": 44.9,
+        "market_heat": 45.0,
         "grades": {
           "valuation": "D",
           "quality": "D",
@@ -513,7 +513,7 @@
         "technical": 68.1,
         "catalyst": 68.4,
         "trend_theme": "その他",
-        "trend_score": 74.6,
+        "trend_score": 74.7,
         "market_heat": 80.5,
         "grades": {
           "valuation": "D",
@@ -528,7 +528,7 @@
         "code": "9831",
         "price": 871.6,
         "change_pct": 5.16,
-        "score": 72.8,
+        "score": 72.9,
         "signal": "有力",
         "valuation": 58.8,
         "quality": 62.5,
@@ -536,8 +536,8 @@
         "technical": 71.1,
         "catalyst": 74.5,
         "trend_theme": "その他",
-        "trend_score": 74.6,
-        "market_heat": 78.5,
+        "trend_score": 74.7,
+        "market_heat": 78.6,
         "grades": {
           "valuation": "D",
           "quality": "D",
@@ -559,7 +559,7 @@
         "technical": 60.3,
         "catalyst": 65.1,
         "trend_theme": "その他",
-        "trend_score": 74.6,
+        "trend_score": 74.7,
         "market_heat": 79.8,
         "grades": {
           "valuation": "D",
@@ -620,7 +620,7 @@
         "code": "4768",
         "price": 4258.0,
         "change_pct": 7.34,
-        "score": 70.2,
+        "score": 70.3,
         "signal": "有力",
         "valuation": 61.6,
         "quality": 55.6,
@@ -628,7 +628,7 @@
         "technical": 68.2,
         "catalyst": 54.7,
         "trend_theme": "その他",
-        "trend_score": 74.6,
+        "trend_score": 74.7,
         "market_heat": 76.4,
         "grades": {
           "valuation": "D",
@@ -643,7 +643,7 @@
         "code": "7453",
         "price": 4699.0,
         "change_pct": -0.28,
-        "score": 69.3,
+        "score": 69.4,
         "signal": "有力",
         "valuation": 53.5,
         "quality": 67.8,
@@ -651,7 +651,7 @@
         "technical": 48.0,
         "catalyst": 78.6,
         "trend_theme": "その他",
-        "trend_score": 74.6,
+        "trend_score": 74.7,
         "market_heat": 78.9,
         "grades": {
           "valuation": "D",
@@ -674,7 +674,7 @@
         "technical": 65.0,
         "catalyst": 50.8,
         "trend_theme": "その他",
-        "trend_score": 74.6,
+        "trend_score": 74.7,
         "market_heat": 80.4,
         "grades": {
           "valuation": "D",
@@ -697,7 +697,7 @@
         "technical": 53.4,
         "catalyst": 70.6,
         "trend_theme": "その他",
-        "trend_score": 74.6,
+        "trend_score": 74.7,
         "market_heat": 74.0,
         "grades": {
           "valuation": "B",
@@ -712,7 +712,7 @@
         "code": "6758",
         "price": 4247.0,
         "change_pct": -2.12,
-        "score": 67.8,
+        "score": 67.7,
         "signal": "有力",
         "valuation": 61.4,
         "quality": 63.2,
@@ -720,8 +720,8 @@
         "technical": 51.1,
         "catalyst": 65.2,
         "trend_theme": "その他",
-        "trend_score": 74.6,
-        "market_heat": 80.6,
+        "trend_score": 74.7,
+        "market_heat": 80.5,
         "grades": {
           "valuation": "D",
           "quality": "D",
@@ -743,7 +743,7 @@
         "technical": 60.9,
         "catalyst": 56.3,
         "trend_theme": "その他",
-        "trend_score": 74.6,
+        "trend_score": 74.7,
         "market_heat": 90.3,
         "grades": {
           "valuation": "D",
@@ -789,8 +789,8 @@
         "technical": 56.3,
         "catalyst": 53.4,
         "trend_theme": "その他",
-        "trend_score": 74.6,
-        "market_heat": 83.8,
+        "trend_score": 74.7,
+        "market_heat": 83.9,
         "grades": {
           "valuation": "D",
           "quality": "D",
@@ -804,7 +804,7 @@
         "code": "8001",
         "price": 2356.0,
         "change_pct": -0.19,
-        "score": 62.5,
+        "score": 62.4,
         "signal": "注目",
         "valuation": 60.1,
         "quality": 61.0,
@@ -813,7 +813,7 @@
         "catalyst": 67.0,
         "trend_theme": "商社",
         "trend_score": 50.5,
-        "market_heat": 72.9,
+        "market_heat": 72.8,
         "grades": {
           "valuation": "D",
           "quality": "D",
@@ -835,7 +835,7 @@
         "technical": 52.4,
         "catalyst": 76.2,
         "trend_theme": "その他",
-        "trend_score": 74.6,
+        "trend_score": 74.7,
         "market_heat": 77.3,
         "grades": {
           "valuation": "D",
@@ -881,7 +881,7 @@
         "technical": 52.3,
         "catalyst": 58.1,
         "trend_theme": "その他",
-        "trend_score": 74.6,
+        "trend_score": 74.7,
         "market_heat": 82.0,
         "grades": {
           "valuation": "D",
@@ -904,8 +904,8 @@
         "technical": 57.7,
         "catalyst": 65.3,
         "trend_theme": "半導体",
-        "trend_score": 23.2,
-        "market_heat": 76.0,
+        "trend_score": 23.3,
+        "market_heat": 76.1,
         "grades": {
           "valuation": "D",
           "quality": "D",
@@ -928,7 +928,7 @@
         "catalyst": 81.8,
         "trend_theme": "金融・証券",
         "trend_score": 54.0,
-        "market_heat": 66.4,
+        "market_heat": 66.5,
         "grades": {
           "valuation": "D",
           "quality": "A",
@@ -951,7 +951,7 @@
         "catalyst": 22.8,
         "trend_theme": "金融・証券",
         "trend_score": 54.0,
-        "market_heat": 90.0,
+        "market_heat": 90.1,
         "grades": {
           "valuation": "C",
           "quality": "D",
@@ -967,7 +967,7 @@
         "code": "4498",
         "price": 2190.0,
         "change_pct": 22.35,
-        "score": 75.4,
+        "score": 75.3,
         "signal": "有力",
         "valuation": 57.5,
         "quality": 64.2,
@@ -975,7 +975,7 @@
         "technical": 76.6,
         "catalyst": 69.2,
         "trend_theme": "その他",
-        "trend_score": 72.9,
+        "trend_score": 72.2,
         "market_heat": 89.0,
         "grades": {
           "valuation": "D",
@@ -990,7 +990,7 @@
         "code": "4503",
         "price": 2977.0,
         "change_pct": -0.43,
-        "score": 73.7,
+        "score": 73.6,
         "signal": "有力",
         "valuation": 62.3,
         "quality": 70.0,
@@ -998,7 +998,7 @@
         "technical": 68.1,
         "catalyst": 68.4,
         "trend_theme": "その他",
-        "trend_score": 72.9,
+        "trend_score": 72.2,
         "market_heat": 80.5,
         "grades": {
           "valuation": "D",
@@ -1006,29 +1006,6 @@
           "financial": "D",
           "technical": "B",
           "catalyst": "B"
-        }
-      },
-      {
-        "name": "マクニカホールディングス",
-        "code": "3132",
-        "price": 3541.0,
-        "change_pct": 5.29,
-        "score": 73.5,
-        "signal": "有力",
-        "valuation": 63.3,
-        "quality": 60.6,
-        "financial": 48.2,
-        "technical": 68.4,
-        "catalyst": 85.5,
-        "trend_theme": "その他",
-        "trend_score": 72.9,
-        "market_heat": 83.1,
-        "grades": {
-          "valuation": "D",
-          "quality": "D",
-          "financial": "D",
-          "technical": "B",
-          "catalyst": "A"
         }
       },
       {
@@ -1044,7 +1021,7 @@
         "technical": 61.9,
         "catalyst": 79.6,
         "trend_theme": "その他",
-        "trend_score": 72.9,
+        "trend_score": 72.2,
         "market_heat": 61.8,
         "grades": {
           "valuation": "C",
@@ -1055,11 +1032,34 @@
         }
       },
       {
+        "name": "マクニカホールディングス",
+        "code": "3132",
+        "price": 3541.0,
+        "change_pct": 5.29,
+        "score": 73.4,
+        "signal": "有力",
+        "valuation": 63.3,
+        "quality": 60.6,
+        "financial": 48.2,
+        "technical": 68.4,
+        "catalyst": 85.5,
+        "trend_theme": "その他",
+        "trend_score": 72.2,
+        "market_heat": 83.1,
+        "grades": {
+          "valuation": "D",
+          "quality": "D",
+          "financial": "D",
+          "technical": "B",
+          "catalyst": "A"
+        }
+      },
+      {
         "name": "ヤマダホールディングス",
         "code": "9831",
         "price": 871.6,
         "change_pct": 5.16,
-        "score": 73.2,
+        "score": 73.1,
         "signal": "有力",
         "valuation": 58.8,
         "quality": 62.5,
@@ -1067,8 +1067,8 @@
         "technical": 71.1,
         "catalyst": 74.5,
         "trend_theme": "その他",
-        "trend_score": 72.9,
-        "market_heat": 78.5,
+        "trend_score": 72.2,
+        "market_heat": 78.6,
         "grades": {
           "valuation": "D",
           "quality": "D",
@@ -1090,7 +1090,7 @@
         "technical": 66.4,
         "catalyst": 65.3,
         "trend_theme": "その他",
-        "trend_score": 72.9,
+        "trend_score": 72.2,
         "market_heat": 64.7,
         "grades": {
           "valuation": "D",
@@ -1137,7 +1137,7 @@
         "catalyst": 64.2,
         "trend_theme": "AI・データセンター",
         "trend_score": 88.0,
-        "market_heat": 88.7,
+        "market_heat": 88.8,
         "grades": {
           "valuation": "D",
           "quality": "D",
@@ -1182,7 +1182,7 @@
         "technical": 60.3,
         "catalyst": 65.1,
         "trend_theme": "その他",
-        "trend_score": 72.9,
+        "trend_score": 72.2,
         "market_heat": 79.8,
         "grades": {
           "valuation": "D",
@@ -1197,7 +1197,7 @@
         "code": "4768",
         "price": 4258.0,
         "change_pct": 7.34,
-        "score": 68.8,
+        "score": 68.7,
         "signal": "有力",
         "valuation": 61.6,
         "quality": 55.6,
@@ -1205,7 +1205,7 @@
         "technical": 68.2,
         "catalyst": 54.7,
         "trend_theme": "その他",
-        "trend_score": 72.9,
+        "trend_score": 72.2,
         "market_heat": 76.4,
         "grades": {
           "valuation": "D",
@@ -1220,7 +1220,7 @@
         "code": "7453",
         "price": 4699.0,
         "change_pct": -0.28,
-        "score": 68.5,
+        "score": 68.4,
         "signal": "有力",
         "valuation": 53.5,
         "quality": 67.8,
@@ -1228,7 +1228,7 @@
         "technical": 48.0,
         "catalyst": 78.6,
         "trend_theme": "その他",
-        "trend_score": 72.9,
+        "trend_score": 72.2,
         "market_heat": 78.9,
         "grades": {
           "valuation": "D",
@@ -1243,7 +1243,7 @@
         "code": "6098",
         "price": 16980.0,
         "change_pct": -1.74,
-        "score": 68.2,
+        "score": 68.1,
         "signal": "有力",
         "valuation": 41.5,
         "quality": 73.5,
@@ -1251,7 +1251,7 @@
         "technical": 49.7,
         "catalyst": 76.4,
         "trend_theme": "その他",
-        "trend_score": 72.9,
+        "trend_score": 72.2,
         "market_heat": 73.9,
         "grades": {
           "valuation": "D",
@@ -1266,7 +1266,7 @@
         "code": "8058",
         "price": 5335.0,
         "change_pct": -1.6,
-        "score": 67.7,
+        "score": 67.8,
         "signal": "有力",
         "valuation": 60.6,
         "quality": 64.9,
@@ -1320,8 +1320,8 @@
         "technical": 51.1,
         "catalyst": 65.2,
         "trend_theme": "その他",
-        "trend_score": 72.9,
-        "market_heat": 80.6,
+        "trend_score": 72.2,
+        "market_heat": 80.5,
         "grades": {
           "valuation": "D",
           "quality": "D",
@@ -1335,7 +1335,7 @@
         "code": "8766",
         "price": 605.1,
         "change_pct": 0.03,
-        "score": 63.3,
+        "score": 63.4,
         "signal": "注目",
         "valuation": 61.0,
         "quality": 44.0,
@@ -1343,7 +1343,7 @@
         "technical": 60.9,
         "catalyst": 56.3,
         "trend_theme": "その他",
-        "trend_score": 72.9,
+        "trend_score": 72.2,
         "market_heat": 90.3,
         "grades": {
           "valuation": "D",
@@ -1367,7 +1367,7 @@
         "catalyst": 67.0,
         "trend_theme": "商社",
         "trend_score": 58.2,
-        "market_heat": 72.9,
+        "market_heat": 72.8,
         "grades": {
           "valuation": "D",
           "quality": "D",
@@ -4062,35 +4062,6 @@
         "quality": 47.6,
         "financial": 62.7,
         "catalyst": 43.0
-      },
-      {
-        "symbol": "8136.T",
-        "reference_date": "2026-12-04",
-        "volume": 9639800.0,
-        "traded_value": 9847055700.0,
-        "vol5_ratio": 0.7992344391817896,
-        "name": "サンリオ",
-        "code": "8136",
-        "price": 1021.5,
-        "change_pct": -1.54,
-        "ma20": 1072.475,
-        "ma50": 1177.53,
-        "ma200": 1099.2170004272461,
-        "ret20": -21.423076923076923,
-        "ret60": -20.72176949941793,
-        "ret120": 18.338737900179947,
-        "ret200": 7.889735231319572,
-        "rsi": 33.14176245210729,
-        "vol_ratio": 0.6660517306303785,
-        "avg_value20": 15712819220.0,
-        "drawdown": -51.4636114861909,
-        "high60": 1351.5,
-        "technical": 41.7,
-        "risk": 36.1,
-        "valuation": 52.4,
-        "quality": 69.3,
-        "financial": 64.5,
-        "catalyst": 59.8
       },
       {
         "symbol": "8801.T",
@@ -25771,7 +25742,7 @@
         "high60": 22.790000915527344,
         "technical": 50.5,
         "risk": 38.6,
-        "valuation": 59.6,
+        "valuation": 59.8,
         "quality": 49.5,
         "financial": 40.6,
         "catalyst": 44.5
@@ -30766,7 +30737,7 @@
         },
         {
           "theme": "その他",
-          "score": 74.6
+          "score": 74.7
         },
         {
           "theme": "金融・証券",
@@ -30786,7 +30757,7 @@
         },
         {
           "theme": "半導体",
-          "score": 23.2
+          "score": 23.3
         }
       ],
       "long": [
@@ -30804,7 +30775,7 @@
         },
         {
           "theme": "その他",
-          "score": 72.9
+          "score": 72.2
         },
         {
           "theme": "商社",

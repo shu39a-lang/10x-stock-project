@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 12:03 JST",
+  "updated_at": "2026-12-05 12:43 JST",
   "engine_version": "4.1-completed-session",
   "scoring": {
     "valuation": 20,
@@ -29,8 +29,8 @@
       "screen_target": 500,
       "screened": 500,
       "history_ok": 485,
-      "liquidity_selected": 484,
-      "fundamental_analyzed": 484,
+      "liquidity_selected": 485,
+      "fundamental_analyzed": 485,
       "short_candidates": 62,
       "medium_candidates": 66,
       "long_candidates": 98
@@ -137,7 +137,7 @@
         "change_pct": -3.35,
         "score": 68.7,
         "signal": "有力",
-        "valuation": 60.6,
+        "valuation": 60.4,
         "quality": 63.8,
         "financial": 64.7,
         "technical": 57.7,
@@ -896,9 +896,9 @@
         "code": "4063",
         "price": 5979.0,
         "change_pct": -3.35,
-        "score": 58.7,
+        "score": 58.6,
         "signal": "注目",
-        "valuation": 60.6,
+        "valuation": 60.4,
         "quality": 63.8,
         "financial": 64.7,
         "technical": 57.7,
@@ -2405,7 +2405,7 @@
         "high60": 6321.0,
         "technical": 57.7,
         "risk": 52.6,
-        "valuation": 60.6,
+        "valuation": 60.4,
         "quality": 63.8,
         "financial": 64.7,
         "catalyst": 65.3
@@ -14788,7 +14788,7 @@
         "high60": 270.0,
         "technical": 64.3,
         "risk": 52.2,
-        "valuation": 66.0,
+        "valuation": 65.9,
         "quality": 48.9,
         "financial": 60.6,
         "catalyst": 42.3
@@ -16340,7 +16340,7 @@
         "change_pct": 2.79,
         "score": 58.7,
         "signal": "注目",
-        "valuation": 50.5,
+        "valuation": 50.6,
         "quality": 62.7,
         "financial": 51.9,
         "technical": 60.5,
@@ -17158,7 +17158,7 @@
         "high60": 485.79998779296875,
         "technical": 48.6,
         "risk": 51.2,
-        "valuation": 57.6,
+        "valuation": 57.3,
         "quality": 88.5,
         "financial": 75.5,
         "catalyst": 84.6
@@ -17361,7 +17361,7 @@
         "high60": 150.58999633789062,
         "technical": 25.5,
         "risk": 23.2,
-        "valuation": 52.3,
+        "valuation": 52.0,
         "quality": 67.6,
         "financial": 37.0,
         "catalyst": 78.0
@@ -17680,7 +17680,7 @@
         "high60": 312.94000244140625,
         "technical": 50.7,
         "risk": 60.7,
-        "valuation": 33.5,
+        "valuation": 33.1,
         "quality": 77.9,
         "financial": 57.1,
         "catalyst": 79.6
@@ -17796,7 +17796,7 @@
         "high60": 285.75,
         "technical": 44.9,
         "risk": 70.8,
-        "valuation": 43.5,
+        "valuation": 43.7,
         "quality": 50.5,
         "financial": 58.0,
         "catalyst": 31.9
@@ -18028,7 +18028,7 @@
         "high60": 427.82000732421875,
         "technical": 47.5,
         "risk": 24.0,
-        "valuation": 31.5,
+        "valuation": 31.2,
         "quality": 84.6,
         "financial": 54.4,
         "catalyst": 85.9
@@ -18405,7 +18405,7 @@
         "high60": 124.25,
         "technical": 41.5,
         "risk": 30.1,
-        "valuation": 43.2,
+        "valuation": 42.7,
         "quality": 59.0,
         "financial": 46.6,
         "catalyst": 47.3
@@ -18753,7 +18753,7 @@
         "high60": 210.4499969482422,
         "technical": 48.6,
         "risk": 47.7,
-        "valuation": 45.8,
+        "valuation": 45.7,
         "quality": 53.7,
         "financial": 37.0,
         "catalyst": 51.5
@@ -19565,7 +19565,7 @@
         "high60": 115.51000213623047,
         "technical": 43.0,
         "risk": 45.1,
-        "valuation": 51.8,
+        "valuation": 52.0,
         "quality": 49.3,
         "financial": 55.4,
         "catalyst": 40.0
@@ -20348,7 +20348,7 @@
         "high60": 79.27999877929688,
         "technical": 60.5,
         "risk": 64.6,
-        "valuation": 50.5,
+        "valuation": 50.6,
         "quality": 62.7,
         "financial": 51.9,
         "catalyst": 54.5
@@ -21276,7 +21276,7 @@
         "high60": 86.66000366210938,
         "technical": 40.0,
         "risk": 19.3,
-        "valuation": 40.1,
+        "valuation": 39.3,
         "quality": 60.5,
         "financial": 65.6,
         "catalyst": 70.9
@@ -21711,7 +21711,7 @@
         "high60": 14.65999984741211,
         "technical": 33.8,
         "risk": 36.2,
-        "valuation": 64.1,
+        "valuation": 63.8,
         "quality": 54.3,
         "financial": 66.5,
         "catalyst": 37.8
@@ -21740,7 +21740,7 @@
         "high60": 15.979999542236328,
         "technical": 51.3,
         "risk": 18.6,
-        "valuation": 62.7,
+        "valuation": 62.8,
         "quality": 50.1,
         "financial": 64.3,
         "catalyst": 31.1
@@ -24350,7 +24350,7 @@
         "high60": 48.13999938964844,
         "technical": 51.9,
         "risk": 35.3,
-        "valuation": 41.4,
+        "valuation": 41.3,
         "quality": 57.9,
         "financial": 58.6,
         "catalyst": 66.6
@@ -25974,7 +25974,7 @@
         "high60": 82.5,
         "technical": 18.4,
         "risk": 19.1,
-        "valuation": 58.7,
+        "valuation": 58.5,
         "quality": 53.6,
         "financial": 58.8,
         "catalyst": 39.7
@@ -26235,7 +26235,7 @@
         "high60": 22.100000381469727,
         "technical": 34.2,
         "risk": 23.5,
-        "valuation": 39.7,
+        "valuation": 39.4,
         "quality": 47.3,
         "financial": 25.0,
         "catalyst": 56.0
@@ -29048,7 +29048,7 @@
         "high60": 12.9399995803833,
         "technical": 37.4,
         "risk": 20.8,
-        "valuation": 57.5,
+        "valuation": 56.7,
         "quality": 60.0,
         "financial": 58.9,
         "catalyst": 62.5
@@ -30647,6 +30647,35 @@
         "quality": 23.4,
         "financial": 65.6,
         "catalyst": 47.9
+      },
+      {
+        "symbol": "CAN",
+        "reference_date": "2026-12-04",
+        "volume": 1432100.0,
+        "traded_value": 3637533.9453697205,
+        "vol5_ratio": 0.5570127822869748,
+        "name": "カナーン・ドッグ",
+        "code": "CAN",
+        "price": 2.54,
+        "change_pct": 1838.93,
+        "ma20": 0.2700999993830919,
+        "ma50": 0.2764800001680851,
+        "ma200": 0.35878500048071144,
+        "ret20": 1163.6815415836538,
+        "ret60": 686.3776635017155,
+        "ret120": 667.371589130958,
+        "ret200": 458.2417337693773,
+        "rsi": 96.7141723872536,
+        "vol_ratio": 0.1714159862972543,
+        "avg_value20": 1439181.0129135847,
+        "drawdown": -96.18122964424167,
+        "high60": 2.5399999618530273,
+        "technical": 57.9,
+        "risk": 18.6,
+        "valuation": 48.8,
+        "quality": 24.9,
+        "financial": 55.8,
+        "catalyst": 30.4
       },
       {
         "symbol": "VEEA",

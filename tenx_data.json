@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 18:56 JST",
+  "updated_at": "2026-12-10 19:26 JST",
   "engine_version": "4.1-completed-session",
   "scoring": {
     "valuation": 20,
@@ -5218,7 +5218,7 @@
         "high60": 10360.0,
         "technical": 55.6,
         "risk": 66.0,
-        "valuation": 55.0,
+        "valuation": 54.9,
         "quality": 51.7,
         "financial": 58.8,
         "catalyst": 51.3
@@ -6552,7 +6552,7 @@
         "high60": 4506.0,
         "technical": 68.0,
         "risk": 57.6,
-        "valuation": 61.8,
+        "valuation": 61.7,
         "quality": 55.6,
         "financial": 65.1,
         "catalyst": 54.7
@@ -8263,7 +8263,7 @@
         "high60": 1934.5,
         "technical": 58.2,
         "risk": 35.6,
-        "valuation": 59.7,
+        "valuation": 59.5,
         "quality": 58.6,
         "financial": 64.1,
         "catalyst": 54.3
@@ -23538,7 +23538,7 @@
         "high60": 26.3799991607666,
         "technical": 68.6,
         "risk": 27.1,
-        "valuation": 44.6,
+        "valuation": 44.3,
         "quality": 68.9,
         "financial": 40.9,
         "catalyst": 67.0

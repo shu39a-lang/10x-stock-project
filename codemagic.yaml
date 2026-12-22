@@ -1158,7 +1158,8 @@ workflows:
         script: |
           set -e
           npm init -y
-          npm install @capacitor/core @capacitor/cli @capacitor/ios
+          # 版を固定する(固定しないと、新しい版で作られるファイルが変わって組み立てが止まる)
+          npm install --save-exact @capacitor/core@8.7.1 @capacitor/cli@8.7.1 @capacitor/ios@8.7.1
           npx cap init "10X STOCK ZERO" "com.shu39a.tenxstockenglish" --web-dir=www --skip-appid-validation
           npx cap add ios
           cat > capacitor.config.json <<'JSON'
@@ -1177,6 +1178,9 @@ workflows:
           cp -f ios-native/TenxStorePlugin.swift ios-native/MainViewController.swift ios/App/App/
           perl -pi -e 's/customClass="CAPBridgeViewController" customModule="Capacitor"/customClass="MainViewController" customModule="App" customModuleProvider="target"/' ios/App/App/Base.lproj/Main.storyboard
           grep -q 'MainViewController' ios/App/App/Base.lproj/Main.storyboard
+          # 最初の画面は SceneDelegate.swift が作るので、こちらも差し替える(しないと料金の画面が出ない)
+          perl -pi -e 's/= CAPBridgeViewController\(\)/= MainViewController()/' ios/App/App/SceneDelegate.swift
+          grep -q '= MainViewController()' ios/App/App/SceneDelegate.swift
           gem list -i xcodeproj >/dev/null || gem install xcodeproj --no-document
           ruby ios-native/add_purchase.rb
 

@@ -23,6 +23,9 @@ workflows:
           cp -f *.js www/ 2>/dev/null || true
           cp -f *.webmanifest www/ 2>/dev/null || true
           cp -f *.png www/ 2>/dev/null || true
+          # v1.3: アプリ内購入(14日無料→1000円の買い切り)の画面を読み込む
+          perl -0pi -e 's#</body>#<script src="paywall.js?v=1"></script>\n</body>#' www/index.html
+          grep -q 'paywall.js' www/index.html
 
       - name: Create Capacitor project
         script: |
@@ -33,6 +36,15 @@ workflows:
           printf '{"plugins":{"CapacitorHttp":{"enabled":true}}}' > capacitor.config.json
           npx cap sync ios
           perl -pi -e 's/com\.shu39a\.stock10x/com.shu39a.10xstock/g' ios/App/App.xcodeproj/project.pbxproj
+
+      - name: Add in-app purchase (v1.3)
+        script: |
+          set -e
+          cp -f ios-native/TenxStorePlugin.swift ios-native/MainViewController.swift ios/App/App/
+          perl -pi -e 's/customClass="CAPBridgeViewController" customModule="Capacitor"/customClass="MainViewController" customModule="App" customModuleProvider="target"/' ios/App/App/Base.lproj/Main.storyboard
+          grep -q 'MainViewController' ios/App/App/Base.lproj/Main.storyboard
+          gem list -i xcodeproj >/dev/null || gem install xcodeproj --no-document
+          ruby ios-native/add_purchase.rb
 
       - name: Install finalized app icon
         script: |
@@ -63,8 +75,9 @@ workflows:
       - name: Set version and build number
         script: |
           cd ios/App
-          agvtool new-marketing-version 1.2
-          agvtool new-version -all "$BUILD_NUMBER"
+          agvtool new-marketing-version 1.3
+          # v1.3: 無料にしたビルドから 100000 を足す(これより小さい番号で入れた人は、有料のころに買った人)
+          agvtool new-version -all "$((100000 + BUILD_NUMBER))"
 
       - name: Build IPA
         script: |

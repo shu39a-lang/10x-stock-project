@@ -1148,7 +1148,7 @@ workflows:
           BASE="https://raw.githubusercontent.com/shu39a-lang/10x-stock-project/main"
           mkdir -p ios-native
           curl -fL --retry 3 "$BASE/paywall.js" -o www/paywall.js
-          for f in TenxStorePlugin.swift MainViewController.swift add_purchase.rb; do
+          for f in TenxStorePlugin.swift MainViewController.swift add_purchase.py; do
             curl -fL --retry 3 "$BASE/ios-native/$f" -o "ios-native/$f"
           done
           perl -0pi -e 's#</body>#<script src="paywall.js?v=1"></script>\n</body>#' www/index.html
@@ -1181,8 +1181,7 @@ workflows:
           # 最初の画面は SceneDelegate.swift が作るので、こちらも差し替える(しないと料金の画面が出ない)
           perl -pi -e 's/= CAPBridgeViewController\(\)/= MainViewController()/' ios/App/App/SceneDelegate.swift
           grep -q '= MainViewController()' ios/App/App/SceneDelegate.swift
-          gem list -i xcodeproj >/dev/null || gem install xcodeproj --no-document
-          ruby ios-native/add_purchase.rb
+          python3 ios-native/add_purchase.py
 
       - name: Install app icon
         script: |

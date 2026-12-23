@@ -47,8 +47,7 @@ workflows:
           # 最初の画面は SceneDelegate.swift が作るので、こちらも差し替える(しないと料金の画面が出ない)
           perl -pi -e 's/= CAPBridgeViewController\(\)/= MainViewController()/' ios/App/App/SceneDelegate.swift
           grep -q '= MainViewController()' ios/App/App/SceneDelegate.swift
-          gem list -i xcodeproj >/dev/null || gem install xcodeproj --no-document
-          ruby ios-native/add_purchase.rb
+          python3 ios-native/add_purchase.py
 
       - name: Install finalized app icon
         script: |

@@ -154,7 +154,8 @@ def screen_universe(market):
     region="jp" if market=="japan" else "us"
     fallback=JP_FALLBACK if market=="japan" else US_FALLBACK
     jp_names=load_jpx_japanese_names() if market=="japan" else {}
-    try:
+    for attempt in range(3):
+      try:
         q=EquityQuery("and",[
             EquityQuery("eq",["region",region]),
             EquityQuery("gt",["intradayprice",50 if market=="japan" else 1]),
@@ -191,8 +192,11 @@ def screen_universe(market):
                 break
         if len(universe)>=100:
             return dict(list(universe.items())[:SCREEN_TARGET]),"yahoo_screener"
-    except Exception as e:
-        print("universe screen error",market,e)
+        print("universe screen too small",market,len(universe))
+      except Exception as e:
+        print("universe screen error",market,attempt+1,e)
+      if attempt<2:
+        time.sleep(20*(attempt+1))
     return dict(fallback),"fallback"
 
 def info_scores(symbol):
@@ -383,14 +387,26 @@ def download_market(universe):
         time.sleep(0.2)
     return rows
 
-def horizon_ok(x,h):
+def short_volume_floor(rows):
+    """Short-term volume requirement, adjusted for market-wide quiet sessions.
+
+    Normally a stock needs 70% of its own 20-day average volume. On holiday weeks
+    and half-days the whole market trades less, so nearly every stock would fail.
+    Compare against the market median on those days; never tighten above 0.70.
+    """
+    ratios=[float(x["vol_ratio"]) for x in rows if np.isfinite(x["vol_ratio"])]
+    if not ratios:
+        return 0.70
+    return float(0.70*np.clip(np.median(ratios),0.20,1.0))
+
+def horizon_ok(x,h,volume_floor=0.70):
     if h=="short":
         return (
             x["price"]>x["ma20"]
             and 42<=x["rsi"]<=72
             and x["technical"]>=50
             and x["ret20"]>-5
-            and x["vol_ratio"]>=0.70
+            and x["vol_ratio"]>=volume_floor
             and x["drawdown"]>-40
         )
     if h=="medium":
@@ -484,11 +500,8 @@ def rank(market):
         reverse=True
     )[:LIQUIDITY_KEEP]
 
-    eligible={
-        x["symbol"]
-        for x in rows
-        if any(horizon_ok(x,h) for h in ("short","medium","long"))
-    }
+    volume_floor=short_volume_floor(rows)
+    print(market,"short volume floor",round(volume_floor,3))
 
     fundamentals={}
     for i,x in enumerate(rows,1):
@@ -509,7 +522,7 @@ def rank(market):
         candidates=[
             make_row(x,fundamentals[x["symbol"]],h)
             for x in rows
-            if horizon_ok(x,h) and x["symbol"] in fundamentals
+            if horizon_ok(x,h,volume_floor) and x["symbol"] in fundamentals
         ]
         out[h]=sorted(
             candidates,
@@ -531,7 +544,8 @@ def rank(market):
         "history_ok":history_ok,
         "liquidity_selected":len(rows),
         "fundamental_analyzed":len(fundamentals),
-        "short_candidates":sum(horizon_ok(x,"short") for x in rows),
+        "short_volume_floor":round(volume_floor,3),
+        "short_candidates":sum(horizon_ok(x,"short",volume_floor) for x in rows),
         "medium_candidates":sum(horizon_ok(x,"medium") for x in rows),
         "long_candidates":sum(horizon_ok(x,"long") for x in rows)
     }

@@ -101,4 +101,23 @@ class Sessions(unittest.TestCase):
             self.assertIsInstance(engine.horizon_ok(row,h),bool)
         self.assertFalse(engine.horizon_ok(row,'short'))
 
+    def test_quiet_market_lowers_short_volume_floor(self):
+        quiet=[{'vol_ratio':v} for v in (0.3,0.35,0.4)]
+        self.assertAlmostEqual(engine.short_volume_floor(quiet),0.245)
+        # A normal or busy market keeps the original requirement.
+        self.assertAlmostEqual(engine.short_volume_floor([{'vol_ratio':1.4}]),0.70)
+        self.assertAlmostEqual(engine.short_volume_floor([]),0.70)
+
+    def test_quiet_day_candidate_passes_only_with_adjusted_floor(self):
+        row=engine.analyze_frame('AAPL','US',candles(),utc('2026-10-01T14:16:00'))
+        row['vol_ratio']=0.45
+        self.assertFalse(engine.horizon_ok(row,'short'))
+        self.assertTrue(engine.horizon_ok(row,'short',0.43))
+
+    def test_universe_screen_retries_before_fallback(self):
+        quotes=[{'symbol':f'S{i}','shortName':f'N{i}'} for i in range(200)]
+        with patch.object(engine.time,'sleep'),patch.object(engine.yf,'screen',side_effect=[RuntimeError('x'),{'quotes':quotes}]):
+            universe,source=engine.screen_universe('usa')
+        self.assertEqual(source,'yahoo_screener');self.assertEqual(len(universe),200)
+
 if __name__=='__main__':unittest.main()

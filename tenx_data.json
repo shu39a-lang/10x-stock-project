@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 00:44 JST",
+  "updated_at": "2027-01-02 11:10 JST",
   "engine_version": "4.1-completed-session",
   "scoring": {
     "valuation": 20,
@@ -116,7 +116,7 @@
         "change_pct": 3.8,
         "score": 74.8,
         "signal": "有力",
-        "valuation": 61.3,
+        "valuation": 61.4,
         "quality": 62.6,
         "financial": 51.9,
         "technical": 68.4,
@@ -555,7 +555,7 @@
         "change_pct": 3.8,
         "score": 73.9,
         "signal": "有力",
-        "valuation": 61.3,
+        "valuation": 61.4,
         "quality": 62.6,
         "financial": 51.9,
         "technical": 68.4,
@@ -1040,7 +1040,7 @@
         "change_pct": 3.8,
         "score": 73.2,
         "signal": "有力",
-        "valuation": 61.3,
+        "valuation": 61.4,
         "quality": 62.6,
         "financial": 51.9,
         "technical": 68.4,
@@ -1566,7 +1566,7 @@
         "high60": 12400.0,
         "technical": 41.3,
         "risk": 25.7,
-        "valuation": 48.2,
+        "valuation": 48.5,
         "quality": 72.7,
         "financial": 62.5,
         "catalyst": 84.6
@@ -3016,7 +3016,7 @@
         "high60": 3918.0,
         "technical": 65.5,
         "risk": 37.3,
-        "valuation": 63.5,
+        "valuation": 63.4,
         "quality": 62.6,
         "financial": 56.0,
         "catalyst": 73.9
@@ -3074,7 +3074,7 @@
         "high60": 26505.0,
         "technical": 46.9,
         "risk": 59.1,
-        "valuation": 45.6,
+        "valuation": 45.5,
         "quality": 70.2,
         "financial": 63.8,
         "catalyst": 66.7
@@ -3132,7 +3132,7 @@
         "high60": 2115.5,
         "technical": 62.2,
         "risk": 62.3,
-        "valuation": 66.3,
+        "valuation": 66.2,
         "quality": 57.4,
         "financial": 61.5,
         "catalyst": 55.8
@@ -3277,7 +3277,7 @@
         "high60": 2777.5,
         "technical": 49.6,
         "risk": 18.6,
-        "valuation": 65.4,
+        "valuation": 65.5,
         "quality": 60.5,
         "financial": 59.2,
         "catalyst": 52.5
@@ -3654,7 +3654,7 @@
         "high60": 3966.0,
         "technical": 45.3,
         "risk": 43.6,
-        "valuation": 46.2,
+        "valuation": 46.6,
         "quality": 56.8,
         "financial": 61.9,
         "catalyst": 53.4
@@ -3770,7 +3770,7 @@
         "high60": 7576.0,
         "technical": 68.4,
         "risk": 64.3,
-        "valuation": 61.3,
+        "valuation": 61.4,
         "quality": 62.6,
         "financial": 51.9,
         "catalyst": 82.8
@@ -5249,7 +5249,7 @@
         "high60": 4443.0,
         "technical": 42.7,
         "risk": 55.4,
-        "valuation": 57.0,
+        "valuation": 56.9,
         "quality": 54.0,
         "financial": 56.6,
         "catalyst": 53.2
@@ -5481,7 +5481,7 @@
         "high60": 6551.0,
         "technical": 47.0,
         "risk": 28.7,
-        "valuation": 67.5,
+        "valuation": 67.0,
         "quality": 70.9,
         "financial": 57.7,
         "catalyst": 72.2
@@ -5539,7 +5539,7 @@
         "high60": 15395.0,
         "technical": 59.9,
         "risk": 43.8,
-        "valuation": 63.6,
+        "valuation": 63.5,
         "quality": 63.2,
         "financial": 62.5,
         "catalyst": 67.5
@@ -6061,7 +6061,7 @@
         "high60": 1577.0,
         "technical": 51.5,
         "risk": 49.3,
-        "valuation": 57.2,
+        "valuation": 58.7,
         "quality": 61.0,
         "financial": 28.3,
         "catalyst": 84.8
@@ -7192,7 +7192,7 @@
         "high60": 3266.0,
         "technical": 52.6,
         "risk": 40.3,
-        "valuation": 62.5,
+        "valuation": 62.4,
         "quality": 60.5,
         "financial": 60.8,
         "catalyst": 61.8
@@ -7598,7 +7598,7 @@
         "high60": 3045.0,
         "technical": 54.8,
         "risk": 60.1,
-        "valuation": 67.0,
+        "valuation": 66.9,
         "quality": 60.0,
         "financial": 62.4,
         "catalyst": 70.5
@@ -7656,7 +7656,7 @@
         "high60": 1158.5,
         "technical": 43.5,
         "risk": 50.8,
-        "valuation": 61.5,
+        "valuation": 61.3,
         "quality": 49.9,
         "financial": 65.0,
         "catalyst": 45.1
@@ -8207,7 +8207,7 @@
         "high60": 1869.0,
         "technical": 70.3,
         "risk": 31.0,
-        "valuation": 47.7,
+        "valuation": 47.8,
         "quality": 50.9,
         "financial": 58.1,
         "catalyst": 50.0
@@ -8440,7 +8440,7 @@
         "technical": 58.5,
         "risk": 54.0,
         "valuation": 51.6,
-        "quality": 44.3,
+        "quality": 44.4,
         "financial": 53.2,
         "catalyst": 60.9
       },
@@ -9019,7 +9019,7 @@
         "high60": 4319.0,
         "technical": 53.3,
         "risk": 58.0,
-        "valuation": 64.5,
+        "valuation": 64.4,
         "quality": 55.3,
         "financial": 53.0,
         "catalyst": 57.2
@@ -9454,7 +9454,7 @@
         "high60": 2330.0,
         "technical": 35.5,
         "risk": 18.6,
-        "valuation": 64.8,
+        "valuation": 64.9,
         "quality": 33.3,
         "financial": 57.2,
         "catalyst": 32.3
@@ -10063,7 +10063,7 @@
         "high60": 4680.0,
         "technical": 65.8,
         "risk": 41.4,
-        "valuation": 68.7,
+        "valuation": 68.8,
         "quality": 68.6,
         "financial": 68.6,
         "catalyst": 65.3
@@ -11252,7 +11252,7 @@
         "high60": 2779.0,
         "technical": 53.8,
         "risk": 29.2,
-        "valuation": 61.6,
+        "valuation": 61.5,
         "quality": 55.0,
         "financial": 56.3,
         "catalyst": 49.4
@@ -11571,7 +11571,7 @@
         "high60": 1904.5,
         "technical": 53.9,
         "risk": 62.4,
-        "valuation": 66.5,
+        "valuation": 66.6,
         "quality": 48.7,
         "financial": 62.0,
         "catalyst": 43.7
@@ -12325,7 +12325,7 @@
         "high60": 389.79998779296875,
         "technical": 60.0,
         "risk": 49.4,
-        "valuation": 58.8,
+        "valuation": 58.7,
         "quality": 63.0,
         "financial": 45.0,
         "catalyst": 69.7
@@ -15667,7 +15667,7 @@
         "change_pct": 1.29,
         "score": 65.6,
         "signal": "有力",
-        "valuation": 62.6,
+        "valuation": 62.7,
         "quality": 71.7,
         "financial": 60.7,
         "technical": 62.1,
@@ -15727,7 +15727,7 @@
         "change_pct": 0.74,
         "score": 63.0,
         "signal": "注目",
-        "valuation": 61.5,
+        "valuation": 61.6,
         "quality": 73.9,
         "financial": 58.8,
         "technical": 61.3,
@@ -15825,9 +15825,9 @@
         "code": "AS",
         "price": 30.33,
         "change_pct": -1.27,
-        "score": 57.9,
+        "score": 57.8,
         "signal": "注目",
-        "valuation": 59.4,
+        "valuation": 59.3,
         "quality": 66.0,
         "financial": 61.3,
         "technical": 52.1,
@@ -15867,7 +15867,7 @@
         "change_pct": -2.0,
         "score": 57.1,
         "signal": "注目",
-        "valuation": 29.1,
+        "valuation": 29.2,
         "quality": 75.3,
         "financial": 57.9,
         "technical": 59.7,
@@ -16147,9 +16147,9 @@
         "code": "NAT",
         "price": 8.21,
         "change_pct": 0.49,
-        "score": 64.5,
+        "score": 64.6,
         "signal": "注目",
-        "valuation": 57.0,
+        "valuation": 57.2,
         "quality": 72.8,
         "financial": 53.1,
         "technical": 70.2,
@@ -16167,9 +16167,9 @@
         "code": "ANET",
         "price": 228.02,
         "change_pct": -2.24,
-        "score": 63.8,
+        "score": 63.7,
         "signal": "注目",
-        "valuation": 24.7,
+        "valuation": 24.4,
         "quality": 79.4,
         "financial": 56.0,
         "technical": 68.5,
@@ -16249,7 +16249,7 @@
         "change_pct": 0.49,
         "score": 62.3,
         "signal": "注目",
-        "valuation": 76.5,
+        "valuation": 76.4,
         "quality": 62.6,
         "financial": 74.1,
         "technical": 52.9,
@@ -16309,7 +16309,7 @@
         "change_pct": -1.27,
         "score": 60.9,
         "signal": "注目",
-        "valuation": 59.4,
+        "valuation": 59.3,
         "quality": 66.0,
         "financial": 61.3,
         "technical": 52.1,
@@ -16329,7 +16329,7 @@
         "change_pct": -2.0,
         "score": 60.2,
         "signal": "注目",
-        "valuation": 29.1,
+        "valuation": 29.2,
         "quality": 75.3,
         "financial": 57.9,
         "technical": 59.7,
@@ -16491,7 +16491,7 @@
         "change_pct": 1.29,
         "score": 66.4,
         "signal": "有力",
-        "valuation": 62.6,
+        "valuation": 62.7,
         "quality": 71.7,
         "financial": 60.7,
         "technical": 62.1,
@@ -16511,7 +16511,7 @@
         "change_pct": 0.74,
         "score": 66.4,
         "signal": "有力",
-        "valuation": 61.5,
+        "valuation": 61.6,
         "quality": 73.9,
         "financial": 58.8,
         "technical": 61.3,
@@ -16569,9 +16569,9 @@
         "code": "NAT",
         "price": 8.21,
         "change_pct": 0.49,
-        "score": 66.1,
+        "score": 66.2,
         "signal": "有力",
-        "valuation": 57.0,
+        "valuation": 57.2,
         "quality": 72.8,
         "financial": 53.1,
         "technical": 70.2,
@@ -16631,7 +16631,7 @@
         "change_pct": -1.12,
         "score": 65.4,
         "signal": "有力",
-        "valuation": 18.9,
+        "valuation": 18.8,
         "quality": 81.3,
         "financial": 63.0,
         "technical": 69.6,
@@ -16671,7 +16671,7 @@
         "change_pct": -2.24,
         "score": 65.2,
         "signal": "有力",
-        "valuation": 24.7,
+        "valuation": 24.4,
         "quality": 79.4,
         "financial": 56.0,
         "technical": 68.5,
@@ -17363,7 +17363,7 @@
         "high60": 212.9199981689453,
         "technical": 69.6,
         "risk": 38.8,
-        "valuation": 18.9,
+        "valuation": 18.8,
         "quality": 81.3,
         "financial": 63.0,
         "catalyst": 90.8
@@ -17595,7 +17595,7 @@
         "high60": 447.4100036621094,
         "technical": 59.7,
         "risk": 63.2,
-        "valuation": 29.1,
+        "valuation": 29.2,
         "quality": 75.3,
         "financial": 57.9,
         "catalyst": 64.4
@@ -17827,7 +17827,7 @@
         "high60": 520.6500244140625,
         "technical": 36.1,
         "risk": 29.3,
-        "valuation": 47.9,
+        "valuation": 47.8,
         "quality": 77.7,
         "financial": 61.1,
         "catalyst": 81.5
@@ -18233,7 +18233,7 @@
         "high60": 235.52000427246094,
         "technical": 62.1,
         "risk": 62.6,
-        "valuation": 62.6,
+        "valuation": 62.7,
         "quality": 71.7,
         "financial": 60.7,
         "catalyst": 83.0
@@ -18378,7 +18378,7 @@
         "high60": 234.69000244140625,
         "technical": 68.5,
         "risk": 56.7,
-        "valuation": 24.7,
+        "valuation": 24.4,
         "quality": 79.4,
         "financial": 56.0,
         "catalyst": 86.7
@@ -18465,7 +18465,7 @@
         "high60": 196.8300018310547,
         "technical": 34.3,
         "risk": 31.0,
-        "valuation": 31.9,
+        "valuation": 31.8,
         "quality": 78.3,
         "financial": 55.6,
         "catalyst": 74.9
@@ -18523,7 +18523,7 @@
         "high60": 71.51000213623047,
         "technical": 40.4,
         "risk": 43.9,
-        "valuation": 54.8,
+        "valuation": 55.1,
         "quality": 48.8,
         "financial": 57.1,
         "catalyst": 33.5
@@ -18871,7 +18871,7 @@
         "high60": 30.790000915527344,
         "technical": 46.4,
         "risk": 66.2,
-        "valuation": 53.6,
+        "valuation": 53.4,
         "quality": 51.1,
         "financial": 51.5,
         "catalyst": 45.5
@@ -19103,7 +19103,7 @@
         "high60": 81.12000274658203,
         "technical": 51.7,
         "risk": 40.6,
-        "valuation": 43.9,
+        "valuation": 44.3,
         "quality": 71.5,
         "financial": 53.6,
         "catalyst": 84.8
@@ -19277,7 +19277,7 @@
         "high60": 154.02999877929688,
         "technical": 61.3,
         "risk": 61.5,
-        "valuation": 61.5,
+        "valuation": 61.6,
         "quality": 73.9,
         "financial": 58.8,
         "catalyst": 81.4
@@ -19306,7 +19306,7 @@
         "high60": 246.49000549316406,
         "technical": 41.8,
         "risk": 32.6,
-        "valuation": 42.7,
+        "valuation": 43.3,
         "quality": 79.0,
         "financial": 58.4,
         "catalyst": 87.4
@@ -19393,7 +19393,7 @@
         "high60": 40.4900016784668,
         "technical": 39.5,
         "risk": 28.8,
-        "valuation": 62.0,
+        "valuation": 61.7,
         "quality": 46.4,
         "financial": 56.9,
         "catalyst": 33.2
@@ -19915,7 +19915,7 @@
         "high60": 163.25,
         "technical": 42.4,
         "risk": 27.5,
-        "valuation": 46.3,
+        "valuation": 46.4,
         "quality": 66.3,
         "financial": 56.6,
         "catalyst": 74.6
@@ -20379,7 +20379,7 @@
         "high60": 82.51000213623047,
         "technical": 46.5,
         "risk": 33.5,
-        "valuation": 53.2,
+        "valuation": 53.5,
         "quality": 62.9,
         "financial": 58.0,
         "catalyst": 65.1
@@ -20524,7 +20524,7 @@
         "high60": 96.1500015258789,
         "technical": 48.2,
         "risk": 66.0,
-        "valuation": 52.5,
+        "valuation": 52.4,
         "quality": 55.6,
         "financial": 38.9,
         "catalyst": 61.4
@@ -20582,7 +20582,7 @@
         "high60": 39.40999984741211,
         "technical": 79.2,
         "risk": 35.5,
-        "valuation": 37.3,
+        "valuation": 39.4,
         "quality": 42.7,
         "financial": 53.7,
         "catalyst": 58.0
@@ -20611,7 +20611,7 @@
         "high60": 42.15999984741211,
         "technical": 46.1,
         "risk": 49.1,
-        "valuation": 47.1,
+        "valuation": 46.9,
         "quality": 59.9,
         "financial": 54.6,
         "catalyst": 75.0
@@ -20930,7 +20930,7 @@
         "high60": 54.08000183105469,
         "technical": 52.3,
         "risk": 54.8,
-        "valuation": 59.6,
+        "valuation": 59.4,
         "quality": 55.0,
         "financial": 56.9,
         "catalyst": 51.4
@@ -21104,7 +21104,7 @@
         "high60": 119.83000183105469,
         "technical": 56.0,
         "risk": 30.2,
-        "valuation": 55.4,
+        "valuation": 55.2,
         "quality": 64.8,
         "financial": 52.9,
         "catalyst": 72.5
@@ -21220,7 +21220,7 @@
         "high60": 101.33999633789062,
         "technical": 49.9,
         "risk": 37.5,
-        "valuation": 56.9,
+        "valuation": 57.1,
         "quality": 50.6,
         "financial": 55.9,
         "catalyst": 52.5
@@ -21365,7 +21365,7 @@
         "high60": 16.059999465942383,
         "technical": 43.9,
         "risk": 51.2,
-        "valuation": 61.4,
+        "valuation": 61.5,
         "quality": 56.1,
         "financial": 50.4,
         "catalyst": 52.9
@@ -21394,7 +21394,7 @@
         "high60": 92.19000244140625,
         "technical": 22.3,
         "risk": 31.4,
-        "valuation": 61.4,
+        "valuation": 62.7,
         "quality": 34.0,
         "financial": 49.5,
         "catalyst": 22.6
@@ -21539,7 +21539,7 @@
         "high60": 44.5,
         "technical": 55.3,
         "risk": 62.4,
-        "valuation": 41.3,
+        "valuation": 41.2,
         "quality": 42.4,
         "financial": 41.2,
         "catalyst": 33.2
@@ -22525,7 +22525,7 @@
         "high60": 26.15999984741211,
         "technical": 49.7,
         "risk": 44.1,
-        "valuation": 57.9,
+        "valuation": 57.8,
         "quality": 78.6,
         "financial": 43.5,
         "catalyst": 70.6
@@ -22757,7 +22757,7 @@
         "high60": 47.599998474121094,
         "technical": 43.7,
         "risk": 41.8,
-        "valuation": 47.6,
+        "valuation": 47.2,
         "quality": 60.9,
         "financial": 42.1,
         "catalyst": 85.3
@@ -23192,7 +23192,7 @@
         "high60": 26.020000457763672,
         "technical": 51.4,
         "risk": 56.9,
-        "valuation": 61.9,
+        "valuation": 61.8,
         "quality": 73.0,
         "financial": 57.5,
         "catalyst": 86.1
@@ -23337,7 +23337,7 @@
         "high60": 35.630001068115234,
         "technical": 56.5,
         "risk": 33.5,
-        "valuation": 50.7,
+        "valuation": 50.5,
         "quality": 69.4,
         "financial": 56.9,
         "catalyst": 77.7
@@ -23656,7 +23656,7 @@
         "high60": 28.020000457763672,
         "technical": 36.5,
         "risk": 38.2,
-        "valuation": 65.8,
+        "valuation": 65.6,
         "quality": 48.0,
         "financial": 64.2,
         "catalyst": 29.1
@@ -23859,7 +23859,7 @@
         "high60": 29.110000610351562,
         "technical": 52.9,
         "risk": 41.7,
-        "valuation": 76.5,
+        "valuation": 76.4,
         "quality": 62.6,
         "financial": 74.1,
         "catalyst": 65.0
@@ -24323,7 +24323,7 @@
         "high60": 17.280000686645508,
         "technical": 35.4,
         "risk": 24.9,
-        "valuation": 65.1,
+        "valuation": 65.0,
         "quality": 77.7,
         "financial": 65.5,
         "catalyst": 83.9
@@ -24816,7 +24816,7 @@
         "high60": 28.540000915527344,
         "technical": 36.5,
         "risk": 22.4,
-        "valuation": 50.1,
+        "valuation": 50.3,
         "quality": 62.1,
         "financial": 46.7,
         "catalyst": 72.1
@@ -24845,7 +24845,7 @@
         "high60": 40.650001525878906,
         "technical": 42.3,
         "risk": 22.2,
-        "valuation": 43.9,
+        "valuation": 44.8,
         "quality": 61.7,
         "financial": 54.4,
         "catalyst": 68.1
@@ -25077,7 +25077,7 @@
         "high60": 23.540000915527344,
         "technical": 43.6,
         "risk": 44.0,
-        "valuation": 61.6,
+        "valuation": 59.1,
         "quality": 51.6,
         "financial": 56.5,
         "catalyst": 49.0
@@ -25193,7 +25193,7 @@
         "high60": 22.25,
         "technical": 38.9,
         "risk": 34.7,
-        "valuation": 55.2,
+        "valuation": 55.3,
         "quality": 63.6,
         "financial": 34.5,
         "catalyst": 64.9
@@ -25338,7 +25338,7 @@
         "high60": 32.459999084472656,
         "technical": 52.1,
         "risk": 48.5,
-        "valuation": 59.4,
+        "valuation": 59.3,
         "quality": 66.0,
         "financial": 61.3,
         "catalyst": 77.3
@@ -25744,9 +25744,9 @@
         "high60": 14.289999961853027,
         "technical": 62.2,
         "risk": 45.1,
-        "valuation": 58.2,
-        "quality": 40.6,
-        "financial": 35.1,
+        "valuation": 54.2,
+        "quality": 42.5,
+        "financial": 29.8,
         "catalyst": 31.0
       },
       {
@@ -25976,7 +25976,7 @@
         "high60": 24.25,
         "technical": 36.8,
         "risk": 33.4,
-        "valuation": 50.3,
+        "valuation": 50.2,
         "quality": 60.9,
         "financial": 37.3,
         "catalyst": 72.2
@@ -26266,7 +26266,7 @@
         "high60": 12.09000015258789,
         "technical": 32.9,
         "risk": 33.0,
-        "valuation": 61.2,
+        "valuation": 61.4,
         "quality": 59.9,
         "financial": 61.9,
         "catalyst": 54.5
@@ -26933,7 +26933,7 @@
         "high60": 8.770000457763672,
         "technical": 60.5,
         "risk": 29.8,
-        "valuation": 60.3,
+        "valuation": 60.5,
         "quality": 64.4,
         "financial": 60.8,
         "catalyst": 60.5
@@ -27194,7 +27194,7 @@
         "high60": 14.199999809265137,
         "technical": 47.1,
         "risk": 34.3,
-        "valuation": 45.4,
+        "valuation": 45.9,
         "quality": 60.1,
         "financial": 43.5,
         "catalyst": 66.4
@@ -27774,7 +27774,7 @@
         "high60": 12.789999961853027,
         "technical": 31.8,
         "risk": 18.6,
-        "valuation": 66.1,
+        "valuation": 66.2,
         "quality": 31.7,
         "financial": 63.3,
         "catalyst": 39.6
@@ -28035,7 +28035,7 @@
         "high60": 5.949999809265137,
         "technical": 45.2,
         "risk": 27.2,
-        "valuation": 56.9,
+        "valuation": 56.8,
         "quality": 65.9,
         "financial": 52.2,
         "catalyst": 71.6
@@ -28470,7 +28470,7 @@
         "high60": 8.789999961853027,
         "technical": 70.2,
         "risk": 52.6,
-        "valuation": 57.0,
+        "valuation": 57.2,
         "quality": 72.8,
         "financial": 53.1,
         "catalyst": 62.1
@@ -29137,7 +29137,7 @@
         "high60": 11.516666412353516,
         "technical": 38.6,
         "risk": 18.6,
-        "valuation": 61.1,
+        "valuation": 61.0,
         "quality": 90.6,
         "financial": 74.9,
         "catalyst": 92.0
@@ -30240,8 +30240,8 @@
         "technical": 30.5,
         "risk": 18.6,
         "valuation": 55.7,
-        "quality": 39.6,
-        "financial": 43.9,
+        "quality": 39.5,
+        "financial": 43.7,
         "catalyst": 71.0
       },
       {
@@ -30529,7 +30529,7 @@
         "high60": 2.4100000858306885,
         "technical": 39.9,
         "risk": 50.2,
-        "valuation": 57.7,
+        "valuation": 57.6,
         "quality": 55.1,
         "financial": 42.5,
         "catalyst": 72.7
